@@ -1,0 +1,7 @@
+{
+  "name": "cloud-engineering-amplify-assignment",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo done"
+  }
+}
